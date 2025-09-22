@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/aisaev/exams/exam_rank4/n_queens",
+      "program": "/Users/aisaev/exams/exam_rank4/n_queens/build/Debug/outDebug"
+    }
+  ]
+}
